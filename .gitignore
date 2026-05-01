@@ -1,0 +1,20 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+
+# Local FAISS indexes and uploaded PDFs
+data/
+faiss_index/
+uploads/
+*.faiss
+*.pkl
+
+# Hugging Face model cache (sentence-transformers downloads land here)
+.cache/
